@@ -1,0 +1,14 @@
+[
+    {
+        "role": "Python Developer",
+        "skills": ["python", "sql", "api", "flask"]
+    },
+    {
+        "role": "Frontend Developer",
+        "skills": ["html", "css", "javascript", "react"]
+    },
+    {
+        "role": "Data Analyst",
+        "skills": ["python", "sql", "data analysis", "excel"]
+    }
+]

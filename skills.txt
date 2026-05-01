@@ -1,0 +1,12 @@
+python
+java
+sql
+html
+css
+javascript
+flask
+api
+react
+data analysis
+excel
+machine learning
